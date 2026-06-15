@@ -1,0 +1,1 @@
+﻿ALTER TABLE Users ADD Pictures nvarchar(100) NULL;
